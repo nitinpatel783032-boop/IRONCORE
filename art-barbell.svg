@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="IRONCORE illustration">
+<defs>
+  <radialGradient id="bg" cx="30%" cy="25%" r="85%"><stop offset="0" stop-color="#342d1c"/><stop offset=".55" stop-color="#15120c"/><stop offset="1" stop-color="#0a0a0a"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d99b"/><stop offset="1" stop-color="#d5b56a"/></linearGradient>
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="900" cy="180" r="260" fill="#d5b56a" fill-opacity=".05"/>
+<rect x="120" y="392" width="960" height="16" rx="8" fill="#bdbdbd"/>
+    <rect x="230" y="220" width="38" height="360" rx="6" fill="url(#gold)"/><rect x="276" y="260" width="38" height="280" rx="6" fill="url(#gold)"/><rect x="318" y="300" width="38" height="200" rx="6" fill="url(#gold)"/><rect x="900" y="220" width="38" height="360" rx="6" fill="url(#gold)"/><rect x="854" y="260" width="38" height="280" rx="6" fill="url(#gold)"/><rect x="812" y="300" width="38" height="200" rx="6" fill="url(#gold)"/>
+    <rect x="180" y="380" width="44" height="40" rx="4" fill="#8a8a8a"/><rect x="976" y="380" width="44" height="40" rx="4" fill="#8a8a8a"/>
+<text x="600" y="745" text-anchor="middle" font-family="Impact,'Arial Narrow',sans-serif" font-size="34" letter-spacing="14" fill="#d5b56a" fill-opacity=".55">IRONCORE</text>
+</svg>
