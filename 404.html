@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — IRONCORE</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0b'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Impact,sans-serif' font-size='38' fill='%23d5b56a'%3EIC%3C/text%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!--
+    This page can be served from ANY depth (e.g. /IRONCORE/some/missing/page on GitHub Pages),
+    so it is fully self-contained: no relative CSS/image paths that could break.
+  -->
+  <style>
+    :root { --bg:#0b0b0b; --gold:#d5b56a; --gold-hi:#f0d99b; --text:#fff; --text-2:#a5a5a5; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:"Inter",system-ui,sans-serif; line-height:1.6; }
+    .nf { min-height:100svh; display:grid; place-items:center; text-align:center; padding:2rem; }
+    .brand { font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif; font-size:2rem; letter-spacing:.12em; }
+    .brand b { color:var(--gold); font-weight:400; }
+    h1 { font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif; font-weight:400; font-size:clamp(7rem,30vw,18rem); color:var(--gold); line-height:.8; margin:1rem 0 0; }
+    h2 { font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif; font-weight:400; font-size:clamp(2rem,6vw,3.5rem); margin:1rem 0; text-transform:uppercase; letter-spacing:.02em; }
+    p { color:var(--text-2); margin:0 0 2rem; }
+    a.btn { display:inline-block; background:var(--gold); color:#0b0b0b; padding:1.05rem 2.1rem; font-size:.8rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; text-decoration:none; transition:background .3s; }
+    a.btn:hover, a.btn:focus-visible { background:var(--gold-hi); }
+    a.btn:focus-visible { outline:2px solid var(--gold-hi); outline-offset:3px; }
+  </style>
+</head>
+<body>
+  <main class="nf" id="main">
+    <div>
+      <div class="brand">IRON<b>CORE</b></div>
+      <h1>404</h1>
+      <h2>This rep didn't count</h2>
+      <p>The page you're looking for doesn't exist or has moved.</p>
+      <a class="btn" id="home" href="/">Back to home</a>
+    </div>
+  </main>
+  <script>
+    // On GitHub Pages project sites the site lives under /<repo>/, so build the home link from that.
+    (function () {
+      var home = document.getElementById("home");
+      var seg = location.pathname.split("/")[1];
+      home.href = /\.github\.io$/.test(location.hostname) && seg ? "/" + seg + "/" : "/";
+    })();
+  </script>
+</body>
+</html>

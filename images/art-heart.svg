@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="IRONCORE illustration">
+<defs>
+  <radialGradient id="bg" cx="30%" cy="25%" r="85%"><stop offset="0" stop-color="#342d1c"/><stop offset=".55" stop-color="#15120c"/><stop offset="1" stop-color="#0a0a0a"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d99b"/><stop offset="1" stop-color="#d5b56a"/></linearGradient>
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="900" cy="180" r="260" fill="#d5b56a" fill-opacity=".05"/>
+<path d="M600 560 C250 360 350 130 600 270 C850 130 950 360 600 560Z" fill="none" stroke="url(#gold)" stroke-width="14"/>
+    <polyline points="140,420 420,420 480,300 560,540 640,260 710,470 760,420 1060,420" fill="none" stroke="#f0d99b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="745" text-anchor="middle" font-family="Impact,'Arial Narrow',sans-serif" font-size="34" letter-spacing="14" fill="#d5b56a" fill-opacity=".55">IRONCORE</text>
+</svg>

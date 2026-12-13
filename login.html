@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff Login — IRONCORE</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin">
+  <main class="login" id="main">
+    <div class="login__card">
+      <a class="brand" href="../index.html">IRON<b>CORE</b></a>
+      <h1>Staff Login</h1>
+      <form id="login-form" class="form" novalidate>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="username" required maxlength="120"></div>
+        <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required maxlength="128"></div>
+        <div class="form-status" id="status" role="status" aria-live="polite"></div>
+        <button class="btn btn--gold btn--block" id="submit" type="submit"><span class="spinner" aria-hidden="true"></span><span class="btn__label">Sign In</span></button>
+      </form>
+      <a class="login__back" href="../index.html">← Back to website</a>
+    </div>
+  </main>
+  <script type="module" src="../js/admin-login.js"></script>
+</body>
+</html>

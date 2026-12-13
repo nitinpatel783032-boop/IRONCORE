@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — IRONCORE Admin</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin">
+  <!-- Shown until the session + admin check passes. The real protection is
+       Row Level Security in the database, not this page being hidden. -->
+  <div class="gate" id="gate">Verifying access…</div>
+
+  <div class="shell" id="shell" hidden>
+    <aside class="side" id="side" aria-label="Admin navigation">
+      <a class="brand" href="../index.html">IRON<b>CORE</b></a>
+      <nav id="tabs">
+        <a href="#overview">Overview</a>
+        <a href="#enquiries">Enquiries <span class="badge" id="badge-new" hidden>0</span></a>
+        <a href="#memberships">Memberships</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#settings">Settings</a>
+      </nav>
+      <div class="side__foot">
+        <span id="who"></span>
+        <button class="btn btn--outline-gold btn--sm" id="logout" type="button">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="main__bar">
+        <div style="display:flex;gap:1rem;align-items:center">
+          <button class="btn btn--ghost btn--sm menu-btn" id="menu-btn" type="button" aria-controls="side" aria-expanded="false">Menu</button>
+          <h1 id="page-title">Overview</h1>
+        </div>
+        <div id="page-actions"></div>
+      </div>
+      <div id="view" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  <dialog class="modal" id="modal"></dialog>
+
+  <script type="module" src="../js/admin.js"></script>
+</body>
+</html>

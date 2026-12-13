@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="IRONCORE illustration">
+<defs>
+  <radialGradient id="bg" cx="30%" cy="25%" r="85%"><stop offset="0" stop-color="#342d1c"/><stop offset=".55" stop-color="#15120c"/><stop offset="1" stop-color="#0a0a0a"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d99b"/><stop offset="1" stop-color="#d5b56a"/></linearGradient>
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="900" cy="180" r="260" fill="#d5b56a" fill-opacity=".05"/>
+<path d="M470 300 C470 150 730 150 730 300" fill="none" stroke="#bdbdbd" stroke-width="42" stroke-linecap="round"/>
+    <circle cx="600" cy="470" r="190" fill="url(#gold)"/><circle cx="600" cy="470" r="190" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="6"/>
+    <ellipse cx="540" cy="400" rx="60" ry="36" fill="#fff" fill-opacity=".18" transform="rotate(-30 540 400)"/>
+    <text x="600" y="500" text-anchor="middle" font-family="Impact,sans-serif" font-size="90" fill="#000" fill-opacity=".55">24</text>
+<text x="600" y="745" text-anchor="middle" font-family="Impact,'Arial Narrow',sans-serif" font-size="34" letter-spacing="14" fill="#d5b56a" fill-opacity=".55">IRONCORE</text>
+</svg>
